@@ -20,6 +20,14 @@ The vulnerability exists in the vulnerability report submission feature. User-su
 10.Inspect the page source and verify that the injected HTML is reflected in the report title, description, and impact sections without proper encoding.
 ## POC (Proof of Concept)
 <!-- Add screenshots, HTTP requests/responses, payloads, or videos that demonstrate the vulnerability. -->
+Image 1:The report submission form containing the injected payloads in the Title, Description, and Impact fields.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/14db1ad9-3137-48ef-b8c0-7efdbc82a317" />
+
+Image 2: JavaScript confirmation dialog triggered by the stored payload when the submitted report is viewed.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/21ba4450-60d5-45d8-a9c5-7bdf2d24dd0b" />
+
+Image 3: Page source showing the injected HTML reflected in the report title, description, and impact content.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/af45d69e-cb86-400c-8c00-a43b017fbfa7" />
 
 ## Impact
 <!-- Explain what an attacker could achieve, who could be affected, and the realistic security consequences. -->
